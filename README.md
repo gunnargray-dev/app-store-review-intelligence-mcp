@@ -1,5 +1,7 @@
 # App Store & Google Play Review Intelligence MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gunnargray-dev-app-store-review-intelligence-mcp-77c0af39/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gunnargray-dev-app-store-review-intelligence-mcp-77c0af39)
+
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-active-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.gunnargray-dev/app-store-review-intelligence-mcp) [![Apify](https://img.shields.io/badge/Apify-hosted%20MCP-97d700)](https://apify.com/parallelstudio/app-store-review-intelligence-mcp) [![Glama score](https://glama.ai/mcp/servers/gunnargray-dev/app-store-review-intelligence-mcp/badges/score.svg)](https://glama.ai/mcp/servers/gunnargray-dev/app-store-review-intelligence-mcp) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/gunnargray-dev/app-store-review-intelligence-mcp/blob/main/LICENSE)
 
 **Ask your AI agent what users hate about any iOS or Android app, and what broke in the last update.** This [MCP](https://modelcontextprotocol.io) server searches the Apple App Store and Google Play, pulls recent reviews for any app (yours or a competitor's), and returns analysis your agent can use directly: top complaints with quotes, rating by version, **what got worse in the latest version**, and side-by-side competitor benchmarks. No API keys, no App Store Connect or Play Console access needed.
